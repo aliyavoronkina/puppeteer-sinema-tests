@@ -1,0 +1,10 @@
+{
+  "default": {
+    "require": [
+      "features/hooks.js",
+      "features/step-definitions/**/*.js"
+    ],
+    "format": ["progress-bar"],
+    "paths": ["features/**/*.feature"]
+  }
+}
